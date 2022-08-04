@@ -10,7 +10,7 @@ fun [SplashScreen](app__com.iamhessam.jsonplaceholder.ui.screen.splash.screen__-
 
 #### Author
 
-hessam
+hessam Mahdiabadi
 
 #### Return
 
