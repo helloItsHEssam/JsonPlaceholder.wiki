@@ -1,0 +1,6 @@
+//[app](index)/[com.iamhessam.jsonplaceholder.utils.extension](app__com.iamhessam.jsonplaceholder.utils.extension__index)/[mapperProcessorToResult](app__com.iamhessam.jsonplaceholder.utils.extension__mapper-processor-to-result)
+
+# mapperProcessorToResult
+
+[androidJvm]\
+fun &lt;[R](app__com.iamhessam.jsonplaceholder.utils.extension__mapper-processor-to-result) : [MviResult](app__com.iamhessam.jsonplaceholder.mvi__-mvi-result__index), [T](app__com.iamhessam.jsonplaceholder.utils.extension__mapper-processor-to-result) : [MviProcessorType](app__com.iamhessam.jsonplaceholder.mvi__-mvi-processor-type__index), [P](app__com.iamhessam.jsonplaceholder.utils.extension__mapper-processor-to-result) : [MviProcessor](app__com.iamhessam.jsonplaceholder.mvi__-mvi-processor__index)&lt;[R](app__com.iamhessam.jsonplaceholder.utils.extension__mapper-processor-to-result), [T](app__com.iamhessam.jsonplaceholder.utils.extension__mapper-processor-to-result)&gt;&gt; Flow&lt;[P](app__com.iamhessam.jsonplaceholder.utils.extension__mapper-processor-to-result)&gt;.[mapperProcessorToResult](app__com.iamhessam.jsonplaceholder.utils.extension__mapper-processor-to-result)(repository: [Repository](app__com.iamhessam.jsonplaceholder.data__-repository__index)): Flow&lt;[R](app__com.iamhessam.jsonplaceholder.utils.extension__mapper-processor-to-result)&gt;

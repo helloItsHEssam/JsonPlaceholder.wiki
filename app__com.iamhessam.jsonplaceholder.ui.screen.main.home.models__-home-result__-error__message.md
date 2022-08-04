@@ -1,0 +1,6 @@
+//[app](index)/[com.iamhessam.jsonplaceholder.ui.screen.main.home.models](app__com.iamhessam.jsonplaceholder.ui.screen.main.home.models__index)/[HomeResult](app__com.iamhessam.jsonplaceholder.ui.screen.main.home.models__-home-result__index)/[Error](app__com.iamhessam.jsonplaceholder.ui.screen.main.home.models__-home-result__-error__index)/[message](app__com.iamhessam.jsonplaceholder.ui.screen.main.home.models__-home-result__-error__message)
+
+# message
+
+[androidJvm]\
+val [message](app__com.iamhessam.jsonplaceholder.ui.screen.main.home.models__-home-result__-error__message): [String](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-string/index.html)
