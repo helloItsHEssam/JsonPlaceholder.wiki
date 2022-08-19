@@ -9,14 +9,12 @@ sealed class [HomeProcessorType](app__com.iamhessam.jsonplaceholder.ui.screen.ma
 
 | Name | Summary |
 |---|---|
-| [Cancel](app__com.iamhessam.jsonplaceholder.ui.screen.main.home.models__-home-processor-type__-cancel__index) | [androidJvm]<br>object [Cancel](app__com.iamhessam.jsonplaceholder.ui.screen.main.home.models__-home-processor-type__-cancel__index) : [HomeProcessorType](app__com.iamhessam.jsonplaceholder.ui.screen.main.home.models__-home-processor-type__index) |
+| [FetchComment](app__com.iamhessam.jsonplaceholder.ui.screen.main.home.models__-home-processor-type__-fetch-comment__index) | [androidJvm]<br>object [FetchComment](app__com.iamhessam.jsonplaceholder.ui.screen.main.home.models__-home-processor-type__-fetch-comment__index) : [HomeProcessorType](app__com.iamhessam.jsonplaceholder.ui.screen.main.home.models__-home-processor-type__index) |
 | [Init](app__com.iamhessam.jsonplaceholder.ui.screen.main.home.models__-home-processor-type__-init__index) | [androidJvm]<br>object [Init](app__com.iamhessam.jsonplaceholder.ui.screen.main.home.models__-home-processor-type__-init__index) : [HomeProcessorType](app__com.iamhessam.jsonplaceholder.ui.screen.main.home.models__-home-processor-type__index) |
-| [Refresh](app__com.iamhessam.jsonplaceholder.ui.screen.main.home.models__-home-processor-type__-refresh__index) | [androidJvm]<br>object [Refresh](app__com.iamhessam.jsonplaceholder.ui.screen.main.home.models__-home-processor-type__-refresh__index) : [HomeProcessorType](app__com.iamhessam.jsonplaceholder.ui.screen.main.home.models__-home-processor-type__index) |
 
 ## Inheritors
 
 | Name |
 |---|
-| [Refresh](app__com.iamhessam.jsonplaceholder.ui.screen.main.home.models__-home-processor-type__-refresh__index) |
+| [FetchComment](app__com.iamhessam.jsonplaceholder.ui.screen.main.home.models__-home-processor-type__-fetch-comment__index) |
 | [Init](app__com.iamhessam.jsonplaceholder.ui.screen.main.home.models__-home-processor-type__-init__index) |
-| [Cancel](app__com.iamhessam.jsonplaceholder.ui.screen.main.home.models__-home-processor-type__-cancel__index) |

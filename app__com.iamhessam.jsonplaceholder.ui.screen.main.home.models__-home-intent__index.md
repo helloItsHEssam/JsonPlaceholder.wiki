@@ -9,10 +9,9 @@ sealed class [HomeIntent](app__com.iamhessam.jsonplaceholder.ui.screen.main.home
 
 | Name | Summary |
 |---|---|
-| [Cancel](app__com.iamhessam.jsonplaceholder.ui.screen.main.home.models__-home-intent__-cancel__index) | [androidJvm]<br>object [Cancel](app__com.iamhessam.jsonplaceholder.ui.screen.main.home.models__-home-intent__-cancel__index) : [HomeIntent](app__com.iamhessam.jsonplaceholder.ui.screen.main.home.models__-home-intent__index) |
+| [FetchComment](app__com.iamhessam.jsonplaceholder.ui.screen.main.home.models__-home-intent__-fetch-comment__index) | [androidJvm]<br>object [FetchComment](app__com.iamhessam.jsonplaceholder.ui.screen.main.home.models__-home-intent__-fetch-comment__index) : [HomeIntent](app__com.iamhessam.jsonplaceholder.ui.screen.main.home.models__-home-intent__index) |
 | [Initial](app__com.iamhessam.jsonplaceholder.ui.screen.main.home.models__-home-intent__-initial__index) | [androidJvm]<br>object [Initial](app__com.iamhessam.jsonplaceholder.ui.screen.main.home.models__-home-intent__-initial__index) : [HomeIntent](app__com.iamhessam.jsonplaceholder.ui.screen.main.home.models__-home-intent__index) |
 | [LoadComment](app__com.iamhessam.jsonplaceholder.ui.screen.main.home.models__-home-intent__-load-comment__index) | [androidJvm]<br>data class [LoadComment](app__com.iamhessam.jsonplaceholder.ui.screen.main.home.models__-home-intent__-load-comment__index)(val commentId: [Int](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-int/index.html)) : [HomeIntent](app__com.iamhessam.jsonplaceholder.ui.screen.main.home.models__-home-intent__index) |
-| [PullToRefresh](app__com.iamhessam.jsonplaceholder.ui.screen.main.home.models__-home-intent__-pull-to-refresh__index) | [androidJvm]<br>object [PullToRefresh](app__com.iamhessam.jsonplaceholder.ui.screen.main.home.models__-home-intent__-pull-to-refresh__index) : [HomeIntent](app__com.iamhessam.jsonplaceholder.ui.screen.main.home.models__-home-intent__index) |
 
 ## Functions
 
@@ -33,6 +32,5 @@ sealed class [HomeIntent](app__com.iamhessam.jsonplaceholder.ui.screen.main.home
 | Name |
 |---|
 | [Initial](app__com.iamhessam.jsonplaceholder.ui.screen.main.home.models__-home-intent__-initial__index) |
-| [PullToRefresh](app__com.iamhessam.jsonplaceholder.ui.screen.main.home.models__-home-intent__-pull-to-refresh__index) |
 | [LoadComment](app__com.iamhessam.jsonplaceholder.ui.screen.main.home.models__-home-intent__-load-comment__index) |
-| [Cancel](app__com.iamhessam.jsonplaceholder.ui.screen.main.home.models__-home-intent__-cancel__index) |
+| [FetchComment](app__com.iamhessam.jsonplaceholder.ui.screen.main.home.models__-home-intent__-fetch-comment__index) |

@@ -2,12 +2,6 @@
 
 # Package com.iamhessam.jsonplaceholder.utils.extra
 
-## Types
-
-| Name | Summary |
-|---|---|
-| [Mapper](app__com.iamhessam.jsonplaceholder.utils.extra__-mapper__index) | [androidJvm]<br>interface [Mapper](app__com.iamhessam.jsonplaceholder.utils.extra__-mapper__index)&lt;[E](app__com.iamhessam.jsonplaceholder.utils.extra__-mapper__index), [D](app__com.iamhessam.jsonplaceholder.utils.extra__-mapper__index)&gt; |
-
 ## Functions
 
 | Name | Summary |

@@ -3,16 +3,16 @@
 # Error
 
 [androidJvm]\
-data class [Error](app__com.iamhessam.jsonplaceholder.ui.screen.main.home.models__-home-result__-error__index)(val message: [String](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-string/index.html)) : [HomeResult](app__com.iamhessam.jsonplaceholder.ui.screen.main.home.models__-home-result__index)
+data class [Error](app__com.iamhessam.jsonplaceholder.ui.screen.main.home.models__-home-result__-error__index)(val error: [ArashniaException](app__com.iamhessam.jsonplaceholder.utils.exception__-arashnia-exception__index)) : [HomeResult](app__com.iamhessam.jsonplaceholder.ui.screen.main.home.models__-home-result__index)
 
 ## Constructors
 
 | | |
 |---|---|
-| [Error](app__com.iamhessam.jsonplaceholder.ui.screen.main.home.models__-home-result__-error__-error) | [androidJvm]<br>fun [Error](app__com.iamhessam.jsonplaceholder.ui.screen.main.home.models__-home-result__-error__-error)(message: [String](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-string/index.html)) |
+| [Error](app__com.iamhessam.jsonplaceholder.ui.screen.main.home.models__-home-result__-error__-error) | [androidJvm]<br>fun [Error](app__com.iamhessam.jsonplaceholder.ui.screen.main.home.models__-home-result__-error__-error)(error: [ArashniaException](app__com.iamhessam.jsonplaceholder.utils.exception__-arashnia-exception__index)) |
 
 ## Properties
 
 | Name | Summary |
 |---|---|
-| [message](app__com.iamhessam.jsonplaceholder.ui.screen.main.home.models__-home-result__-error__message) | [androidJvm]<br>val [message](app__com.iamhessam.jsonplaceholder.ui.screen.main.home.models__-home-result__-error__message): [String](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-string/index.html) |
+| [error](app__com.iamhessam.jsonplaceholder.ui.screen.main.home.models__-home-result__-error__error) | [androidJvm]<br>val [error](app__com.iamhessam.jsonplaceholder.ui.screen.main.home.models__-home-result__-error__error): [ArashniaException](app__com.iamhessam.jsonplaceholder.utils.exception__-arashnia-exception__index) |

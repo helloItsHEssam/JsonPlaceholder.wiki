@@ -9,9 +9,9 @@ sealed class [HomeResult](app__com.iamhessam.jsonplaceholder.ui.screen.main.home
 
 | Name | Summary |
 |---|---|
-| [Error](app__com.iamhessam.jsonplaceholder.ui.screen.main.home.models__-home-result__-error__index) | [androidJvm]<br>data class [Error](app__com.iamhessam.jsonplaceholder.ui.screen.main.home.models__-home-result__-error__index)(val message: [String](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-string/index.html)) : [HomeResult](app__com.iamhessam.jsonplaceholder.ui.screen.main.home.models__-home-result__index) |
+| [Error](app__com.iamhessam.jsonplaceholder.ui.screen.main.home.models__-home-result__-error__index) | [androidJvm]<br>data class [Error](app__com.iamhessam.jsonplaceholder.ui.screen.main.home.models__-home-result__-error__index)(val error: [ArashniaException](app__com.iamhessam.jsonplaceholder.utils.exception__-arashnia-exception__index)) : [HomeResult](app__com.iamhessam.jsonplaceholder.ui.screen.main.home.models__-home-result__index) |
 | [Loading](app__com.iamhessam.jsonplaceholder.ui.screen.main.home.models__-home-result__-loading__index) | [androidJvm]<br>object [Loading](app__com.iamhessam.jsonplaceholder.ui.screen.main.home.models__-home-result__-loading__index) : [HomeResult](app__com.iamhessam.jsonplaceholder.ui.screen.main.home.models__-home-result__index) |
-| [Success](app__com.iamhessam.jsonplaceholder.ui.screen.main.home.models__-home-result__-success__index) | [androidJvm]<br>data class [Success](app__com.iamhessam.jsonplaceholder.ui.screen.main.home.models__-home-result__-success__index)(val response: [String](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-string/index.html)) : [HomeResult](app__com.iamhessam.jsonplaceholder.ui.screen.main.home.models__-home-result__index) |
+| [Success](app__com.iamhessam.jsonplaceholder.ui.screen.main.home.models__-home-result__-success__index) | [androidJvm]<br>data class [Success](app__com.iamhessam.jsonplaceholder.ui.screen.main.home.models__-home-result__-success__index)(val response: [List](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin.collections/-list/index.html)&lt;[CommentEntity](app__com.iamhessam.jsonplaceholder.data.local.db.room.entity__-comment-entity__index)&gt;) : [HomeResult](app__com.iamhessam.jsonplaceholder.ui.screen.main.home.models__-home-result__index) |
 
 ## Inheritors
 

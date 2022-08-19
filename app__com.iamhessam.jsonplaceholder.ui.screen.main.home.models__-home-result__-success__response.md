@@ -3,4 +3,4 @@
 # response
 
 [androidJvm]\
-val [response](app__com.iamhessam.jsonplaceholder.ui.screen.main.home.models__-home-result__-success__response): [String](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-string/index.html)
+val [response](app__com.iamhessam.jsonplaceholder.ui.screen.main.home.models__-home-result__-success__response): [List](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin.collections/-list/index.html)&lt;[CommentEntity](app__com.iamhessam.jsonplaceholder.data.local.db.room.entity__-comment-entity__index)&gt;

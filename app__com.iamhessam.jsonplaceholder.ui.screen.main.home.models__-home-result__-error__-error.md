@@ -3,4 +3,4 @@
 # Error
 
 [androidJvm]\
-fun [Error](app__com.iamhessam.jsonplaceholder.ui.screen.main.home.models__-home-result__-error__-error)(message: [String](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-string/index.html))
+fun [Error](app__com.iamhessam.jsonplaceholder.ui.screen.main.home.models__-home-result__-error__-error)(error: [ArashniaException](app__com.iamhessam.jsonplaceholder.utils.exception__-arashnia-exception__index))

@@ -1,9 +1,9 @@
-//[app](index)/[com.iamhessam.jsonplaceholder.ui.screen.main.home.models](app__com.iamhessam.jsonplaceholder.ui.screen.main.home.models__index)/[HomeIntent](app__com.iamhessam.jsonplaceholder.ui.screen.main.home.models__-home-intent__index)/[Cancel](app__com.iamhessam.jsonplaceholder.ui.screen.main.home.models__-home-intent__-cancel__index)
+//[app](index)/[com.iamhessam.jsonplaceholder.ui.screen.main.home.models](app__com.iamhessam.jsonplaceholder.ui.screen.main.home.models__index)/[HomeIntent](app__com.iamhessam.jsonplaceholder.ui.screen.main.home.models__-home-intent__index)/[FetchComment](app__com.iamhessam.jsonplaceholder.ui.screen.main.home.models__-home-intent__-fetch-comment__index)
 
-# Cancel
+# FetchComment
 
 [androidJvm]\
-object [Cancel](app__com.iamhessam.jsonplaceholder.ui.screen.main.home.models__-home-intent__-cancel__index) : [HomeIntent](app__com.iamhessam.jsonplaceholder.ui.screen.main.home.models__-home-intent__index)
+object [FetchComment](app__com.iamhessam.jsonplaceholder.ui.screen.main.home.models__-home-intent__-fetch-comment__index) : [HomeIntent](app__com.iamhessam.jsonplaceholder.ui.screen.main.home.models__-home-intent__index)
 
 ## Functions
 

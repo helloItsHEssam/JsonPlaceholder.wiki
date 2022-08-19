@@ -18,6 +18,7 @@ abstract class [RepositoryModule](app__com.iamhessam.jsonplaceholder.di__-reposi
 | Name | Summary |
 |---|---|
 | [LocalProvideModule](app__com.iamhessam.jsonplaceholder.di__-repository-module__-local-provide-module__index) | [androidJvm]<br>@Module(includes = [[RepositoryModule::class](app__com.iamhessam.jsonplaceholder.di__-repository-module__index)])<br>interface [LocalProvideModule](app__com.iamhessam.jsonplaceholder.di__-repository-module__-local-provide-module__index) |
+| [RemoteProvideModule](app__com.iamhessam.jsonplaceholder.di__-repository-module__-remote-provide-module__index) | [androidJvm]<br>@Module(includes = [[RepositoryModule::class](app__com.iamhessam.jsonplaceholder.di__-repository-module__index)])<br>interface [RemoteProvideModule](app__com.iamhessam.jsonplaceholder.di__-repository-module__-remote-provide-module__index) |
 
 ## Functions
 

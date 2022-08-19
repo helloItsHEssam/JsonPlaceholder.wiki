@@ -3,4 +3,4 @@
 # error
 
 [androidJvm]\
-val [error](app__com.iamhessam.jsonplaceholder.ui.screen.main.home.models__-home-view-state__error): [String](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-string/index.html)? = null
+val [error](app__com.iamhessam.jsonplaceholder.ui.screen.main.home.models__-home-view-state__error): [ArashniaException](app__com.iamhessam.jsonplaceholder.utils.exception__-arashnia-exception__index)? = null
